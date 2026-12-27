@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="Workspace" id="{40891e76-3f98-4cbe-a254-b5cfe06b0ad8}">
+		<property name="builtBanksOutputDirectory">
+			<value>../../../../../../../Temp/ELIASWILSONSUNITYUPPGIFT3D/Unity_3D-Gamekit_Student_2026/Assets/Plugins/FMOD/Banks</value>
+		</property>
+		<relationship name="masterEventFolder">
+			<destination>{75b245f8-6dc0-4820-a12d-dedb3a17b7a8}</destination>
+		</relationship>
+		<relationship name="masterTagFolder">
+			<destination>{8f03d60e-52fa-446d-9865-832c38667456}</destination>
+		</relationship>
+		<relationship name="masterEffectPresetFolder">
+			<destination>{97f83733-8589-4af1-9736-d6c39b233eff}</destination>
+		</relationship>
+		<relationship name="masterParameterPresetFolder">
+			<destination>{711b1e6e-955e-4b84-8d16-0616c377c246}</destination>
+		</relationship>
+		<relationship name="masterBankFolder">
+			<destination>{59948106-3aab-4c19-960f-804234faef4a}</destination>
+		</relationship>
+		<relationship name="masterSandboxFolder">
+			<destination>{88d2df06-5ca6-4838-969c-3f9f350a929d}</destination>
+		</relationship>
+		<relationship name="masterAssetFolder">
+			<destination>{bd6f9d91-de4f-47f1-a524-e96e9584ff76}</destination>
+		</relationship>
+		<relationship name="mixer">
+			<destination>{50860ad3-9b5f-40cb-9319-6a362ff402bb}</destination>
+		</relationship>
+		<relationship name="profilerSessionFolder">
+			<destination>{77522641-d5c2-4f73-a56b-bb6c5fa9366a}</destination>
+		</relationship>
+		<relationship name="platforms">
+			<destination>{1aa7095f-1311-41fe-a5e1-20058d4b0168}</destination>
+		</relationship>
+	</object>
+</objects>
