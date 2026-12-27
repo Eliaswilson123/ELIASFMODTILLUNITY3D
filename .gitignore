@@ -1,0 +1,4 @@
+*Ignore These FMOD-Files
+.*/
+!.gitignore
+/metadata/workspace.xml
