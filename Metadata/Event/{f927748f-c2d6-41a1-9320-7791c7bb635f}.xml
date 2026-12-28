@@ -2,10 +2,10 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{f927748f-c2d6-41a1-9320-7791c7bb635f}">
 		<property name="name">
-			<value>sadsadsad</value>
+			<value>HealthPickUp</value>
 		</property>
 		<property name="outputFormat">
-			<value>0</value>
+			<value>1</value>
 		</property>
 		<relationship name="folder">
 			<destination>{75b245f8-6dc0-4820-a12d-dedb3a17b7a8}</destination>
@@ -38,6 +38,9 @@
 		</relationship>
 	</object>
 	<object class="MasterTrack" id="{c7a28f1d-c499-45cf-bd5d-21deca0ce43c}">
+		<relationship name="modules">
+			<destination>{a2f9463d-7b2d-47a3-9f3b-cc24c16122b0}</destination>
+		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{c9519a17-eed8-4a04-af15-9d1870fb95f4}</destination>
 		</relationship>
@@ -56,9 +59,9 @@
 	<object class="EventAutomatableProperties" id="{06aaf0b2-d024-45fd-b2bf-4cc5a230f312}" />
 	<object class="MarkerTrack" id="{43a77ff0-d10a-4ec9-b7b3-93583eff99f7}" />
 	<object class="Timeline" id="{e674a2d8-40f8-4779-b0d1-17867387bb08}">
-		<property name="isProxyEnabled">
-			<value>false</value>
-		</property>
+		<relationship name="modules">
+			<destination>{a2f9463d-7b2d-47a3-9f3b-cc24c16122b0}</destination>
+		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{c9519a17-eed8-4a04-af15-9d1870fb95f4}">
 		<relationship name="effectChain">
@@ -69,6 +72,11 @@
 		</relationship>
 		<relationship name="mixer">
 			<destination>{15eb710a-3df2-4fad-812a-70a90a89b8bc}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{a2f9463d-7b2d-47a3-9f3b-cc24c16122b0}">
+		<relationship name="audioFile">
+			<destination>{d022ade3-ca3b-44cc-9231-123c6fb1b07f}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusEffectChain" id="{2d612ffb-d1f8-4d7d-8343-b18a0ec07b63}">
