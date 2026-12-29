@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{2c5a9cd0-0dfe-467b-970c-69315b9dbe82}">
+		<property name="assetPath">
+			<value>Door_1_closing 222.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.83818594104308386</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{bd6f9d91-de4f-47f1-a524-e96e9584ff76}</destination>
+		</relationship>
+	</object>
+</objects>
